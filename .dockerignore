@@ -1,0 +1,10 @@
+.venv
+.git
+__pycache__
+data
+*.db*
+.env
+.DS_Store
+.idea
+.vscode
+.ruff_cache
